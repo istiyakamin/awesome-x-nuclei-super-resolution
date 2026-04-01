@@ -97,7 +97,7 @@ By participating in this project, you agree to abide by our [Code of Conduct](CO
 **Example:**
 
 ```markdown
-- [Deep Diffusion Priors for ²³Na Brain SR](https://doi.org/10.1002/mrm.XXXXX) (2024, MRM) — Score-based diffusion model conditioned on ¹H T1 anatomy; achieves 6× SR with no perceptible anatomical hallucinations. `[²³Na]` `[diffusion-model]` `[guided-SR]`
+- [Deep Diffusion Priors for ²³Na Brain SR](https://doi.org/10.xxxx/replace-with-real-doi) (2024, MRM) — Score-based diffusion model conditioned on ¹H T1 anatomy; achieves 6× SR with no perceptible anatomical hallucinations. `[²³Na]` `[diffusion-model]` `[guided-SR]`
 ```
 
 **Rules:**
@@ -122,7 +122,7 @@ By participating in this project, you agree to abide by our [Code of Conduct](CO
 **Example:**
 
 ```markdown
-| [Munich ²³Na Knee](https://doi.org/10.1002/mrm.XXXXX) | ²³Na | 7T Siemens | 1.5mm iso | 30 | Public (request) | Paired low/high-res; T1 co-registered |
+| [Munich ²³Na Knee](https://doi.org/10.xxxx/replace-with-real-doi) | ²³Na | 7T Siemens | 1.5mm iso | 30 | Public (request) | Paired low/high-res; T1 co-registered |
 ```
 
 **Required fields:**

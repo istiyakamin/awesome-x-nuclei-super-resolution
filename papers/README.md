@@ -99,5 +99,3 @@ The following foundational papers are widely cited in X-nuclei MRI SR work.
 - [Enhanced Deep Residual Networks for Single Image Super-Resolution (EDSR)](https://arxiv.org/abs/1707.02921) (2017, CVPR Workshops) — Removes batch normalization from ResNet for SR; a standard strong baseline in MRI SR literature. `[foundations]` `[CNN]`
 
 - [SwinIR: Image Restoration Using Swin Transformer](https://arxiv.org/abs/2108.10257) (2021, ICCV Workshops) — Swin Transformer for image restoration; achieves strong SR results and has been adapted for 3D MRI. `[foundations]` `[transformer]`
-
-- [Image Super-Resolution Using Deep Convolutional Networks](https://arxiv.org/abs/1501.00092) (2014, IEEE TPAMI) — Extended SRCNN journal paper with full analysis; essential reference for any CNN-based MRI SR work. `[foundations]` `[CNN]`

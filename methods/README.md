@@ -190,7 +190,7 @@ LR input  →  Conv(64,9×9) → ReLU
 - Limited receptive field — misses long-range anatomical context
 - Tends to over-smooth textures
 
-**Starter code:** [code/README.md → SRCNN-Na](../code/README.md)
+**Starter code:** See the U-Net template in [code/README.md](../code/README.md) as a starting point.
 
 ---
 

@@ -110,9 +110,9 @@ Low-Resolution X-Nuclei Image  ←──── Co-registered ¹H Image
 ## Your First Steps
 
 1. **Read the physics primer** → [docs/physics_primer.md](physics_primer.md)
-2. **Load a ²³Na dataset** → [tutorials/02_sodium_data_loading.ipynb](../tutorials/02_sodium_data_loading.ipynb)
-3. **Run your first SR baseline** → [tutorials/03_classical_sr_comparison.ipynb](../tutorials/03_classical_sr_comparison.ipynb)
-4. **Train your first deep SR model** → [tutorials/05_unet_training.ipynb](../tutorials/05_unet_training.ipynb)
+2. **Load a ²³Na dataset** → Tutorial 02 *(coming soon — see [tutorials/README.md](../tutorials/README.md))*
+3. **Run your first SR baseline** → Tutorial 03 *(coming soon — see [tutorials/README.md](../tutorials/README.md))*
+4. **Train your first deep SR model** → Tutorial 05 *(coming soon — see [tutorials/README.md](../tutorials/README.md))*
 5. **Compare to the benchmark** → [benchmarks/README.md](../benchmarks/README.md)
 
 ---
